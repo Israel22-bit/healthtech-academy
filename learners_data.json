@@ -1,0 +1,33 @@
+{
+  "learners": {
+    "1": {
+      "name": "Demo Student",
+      "email": "demo@healthtech.com",
+      "skills": {
+        "nhs_gdpr": 0.5,
+        "nhs_workflows": 0.65,
+        "data_analysis": 0.5
+      },
+      "history": [
+        {
+          "skill": "nhs_workflows",
+          "question_id": 9,
+          "correct": true,
+          "time_spent": 10,
+          "timestamp": "2025-11-19 22:19"
+        }
+      ]
+    },
+    "2": {
+      "name": "Test User",
+      "email": "test@healthtech.com",
+      "skills": {
+        "nhs_gdpr": 0.5,
+        "nhs_workflows": 0.5,
+        "data_analysis": 0.5
+      },
+      "history": []
+    }
+  },
+  "next_id": 3
+}
